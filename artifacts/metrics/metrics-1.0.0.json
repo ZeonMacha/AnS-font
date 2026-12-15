@@ -1,0 +1,74 @@
+{
+  "elapsed_sec": 262.1,
+  "tonggui_total": 8105,
+  "missing_targets": 4101,
+  "missing_packed": 4091,
+  "variant_targets": 1387,
+  "variants_packed": 1048,
+  "blocked_to_review": 349,
+  "gate_pass_rate": 0.9364,
+  "zero_mid_share": 0.6235,
+  "total_snapped_segs": 124588,
+  "total_line_segs": 161860,
+  "total_reverted_contours": 16383,
+  "total_dropped_speckles": 23,
+  "total_repaired_phantoms": 0,
+  "tier_breakdown_missing": {
+    "Tier3_GlobalSDF_v46": 4091
+  },
+  "tier_breakdown_variants": {
+    "Tier3_GlobalSDF_v46": 1048
+  },
+  "keep_policy_12_tg": 8,
+  "keep_same_gid": 1678,
+  "keep_v1_v2_exempt": 116,
+  "keep_already_sc": 815,
+  "merged_tg_coverage_by_level": {
+    "1": 3499,
+    "2": 2996,
+    "3": 1600
+  },
+  "merged_tg_total_covered": 8095,
+  "model": "transformer_v46 in_ch=5 max_shift=24.0",
+  "checkpoint_warnings": [],
+  "invariants": {
+    "missing_disjoint_variants": true,
+    "missing_disjoint_base": true,
+    "variants_subset_base": true,
+    "hard_keep_12_point_exact": true
+  },
+  "lineage": {
+    "run_type": "build_tg8105",
+    "semver": "1.0.0",
+    "git_commit": null,
+    "inputs": {
+      "skip_otf": {
+        "path": "inputs/FOT-ModeMinALargePro-B.OTF",
+        "sha256": "4ef74aa46c5045b1bcfe4a2aecb77a1e2f6f6feacbc263153e82f377df821fd4",
+        "size_bytes": 4296456
+      },
+      "ckpt_path": {
+        "path": "artifacts/checkpoints/zh-sdf-global-1.0.0.pt",
+        "sha256": "76a6803e7dd3ead043706ccffaaef82a48c0c3c4e9c5a244988510633a66ecbb",
+        "size_bytes": 146331588
+      }
+    },
+    "outputs": {
+      "missing_otf": {
+        "path": "dist/AnS-ModeMinALargePro-B-1.0.0-Missing.otf",
+        "sha256": "0d7804545ef8b5a47ae871992e4f6593aba9908d4f6375cfa72874e4a9713074",
+        "size_bytes": 2276812
+      },
+      "variants_otf": {
+        "path": "dist/AnS-ModeMinALargePro-B-1.0.0-SCVariants.otf",
+        "sha256": "f1e2235cb5e445dfa99e2c2b1f5c5d6e6adf20f02798af11516d4dd8401381fd",
+        "size_bytes": 614108
+      },
+      "full_otf": {
+        "path": "dist/AnS-ModeMinALargePro-B-1.0.0-Full.otf",
+        "sha256": "82792e72d0cd720c8a98e36fe10babb78c4e0447031edfffcd8a6a33b8e12c21",
+        "size_bytes": 6490148
+      }
+    }
+  }
+}

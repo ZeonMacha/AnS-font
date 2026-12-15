@@ -1,0 +1,24 @@
+# Python & Virtualenvs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.uv_cache/
+
+# Generated Dataset Caches, Large Checkpoints, Bitmaps & Logs
+datasets/
+artifacts/datasets/
+artifacts/checkpoints/*.pt
+zh-sdf-global-*.pt
+artifacts/cache/
+artifacts/bmp/
+artifacts/logs/*.log
+*.log
+
+# Downloadable Raw Input Dictionaries & Reference Noto Variable Fonts (kept outside Git)
+inputs/data_v2/ids.txt
+inputs/data_v2/mmh_*.txt
+inputs/Noto*.ttc
+inputs/Noto*.otf
